@@ -10,6 +10,20 @@
 <sup>6</sup>Penghu Marine Biological Research Centre, Makong, Penghu County, 880, Taiwan<br>
 <hr>
 
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC--BY--NC--SA--4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+## Licence
+
+This work is licensed under a
+[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+(SPDX-License-Identifier: CC-BY-NC-SA-4.0).
+
+You are free to share and adapt this material for non-commercial purposes,
+provided you give appropriate credit and distribute your contributions
+under the same licence.
+
+[![CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
 <h2><strong><em>Overview</strong></em></h2>
 <p>This repository contains the dataset used in the study published in PLOSONE titled "IStructure of benthic communities along the Taiwan latitudinal gradient". The research documents the structure of benthic communities around Taiwan, by comparing its assemblages in four regions, analyzing the effects of the latitudinal gradient, and highlighting regional characteristics. Surveys were performed between 2011 and 2012.</p><br>
 
